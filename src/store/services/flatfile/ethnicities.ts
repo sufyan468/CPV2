@@ -1,0 +1,50 @@
+import { ObjectArrayType } from '@/utils/types';
+
+const ETHNICITIES = {
+	AU: [
+		'Aboriginal',
+		'Torres Strait Islander',
+		'Not Aboriginal or Torres Strait Islander',
+		'Both Aboriginal and Torres Strait Islander',
+	],
+	BG: ['Bulgarian', 'Turkish', 'Gypsies'],
+	CA: ['North American Indian', 'Metis', 'Inuit (Eskimo)'],
+	CN: ['Han', 'Zhuang', 'Hui', 'Manchu', 'Uyghurs'],
+	CZ: [
+		'Czech',
+		'Moravian',
+		'Slovak',
+		'Ukrainian',
+		'Polish',
+		'Vietnamese',
+		'German',
+		'Russian',
+		'Silesians',
+		'Hungarian',
+		'Romani',
+	],
+	DE: ['German', 'Turkish', 'Polish', 'Syrian ', 'Romanian/Romani'],
+	GB: ['British', 'Irish'],
+	GU: [
+		'Chamorro',
+		'Samoan',
+		'White',
+		'Black',
+		'Carolinian',
+		'Filipino',
+		'Japanese',
+		'Korean',
+		'Palauan',
+		'Tongan',
+	],
+	MX: ['Indigenous', 'Non-Indigenous'],
+	NL: ['Dutch', 'Turkish', 'Moroccan', 'Indonesian', 'German', 'Surinamese', 'Polish'],
+	PL: ['Polish', 'Silesian', 'German', 'Ukrainian'],
+	PT: ['Portuguese', 'Brazilian', 'Black ', 'Mixed Race'],
+	RO: ['Romanian', 'Hungarian', 'Romani'],
+	SE: ['Swedish', 'Syrian', 'Iraqi', 'Finnish'],
+	US: ['Hispanic or Latino', 'Non-Hispanic or Latino'],
+	ZA: ['Black African', 'Coloured', 'Indian or Asian', 'White'],
+} as ObjectArrayType;
+
+export default ETHNICITIES;
